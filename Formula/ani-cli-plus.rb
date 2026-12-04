@@ -2,27 +2,27 @@
 class AniCliPlus < Formula
   desc "Anime, movies and series from the command line, with mpv, Raycast and tracking"
   homepage "https://github.com/alt-plus-f4/ani-cli-plus"
-  version "6.3.0"
+  version "6.4.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.3.0/ani-cli-plus-aarch64-apple-darwin.tar.gz"
-      sha256 "12e3fab1239c71cc31e950343799b69eba0954cc412569ed66516b1d11861516"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.0/ani-cli-plus-aarch64-apple-darwin.tar.gz"
+      sha256 "53fb6f4d16a56d261bd86decf3dff688d1fa43368ecb2ef4113a232f04ccc7d2"
     end
     on_intel do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.3.0/ani-cli-plus-x86_64-apple-darwin.tar.gz"
-      sha256 "e7ccbce12b45803a111a488c342305e7cccb298f3e19687860eabe0237b66013"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.0/ani-cli-plus-x86_64-apple-darwin.tar.gz"
+      sha256 "c871712ec857c9c85ef0c69e7494e277cdc044dddea95a820aa715dd47b4c5d4"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.3.0/ani-cli-plus-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "14a01a8821a4e3dcb0a464ca78327a1203ea8f811df1af78b9fbee5b4c646845"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.0/ani-cli-plus-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "04d7dc24e1302da1e395b9728927afa03113cd28abb0f8548932afb9b9a368d8"
     end
     on_intel do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.3.0/ani-cli-plus-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "140b3f3221c4a4bb9fd9c5d41eb7bdd61c83d045347aa2f956f9fd838eccfbb5"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.0/ani-cli-plus-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4574d956acf0a1b9bdbe2aa37e21c11daca85b9ccead9ccf2dd7eadc22ae1671"
     end
   end
 
