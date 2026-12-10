@@ -2,30 +2,31 @@
 class AniCliPlus < Formula
   desc "Anime, movies and series from the command line, with mpv, Raycast and tracking"
   homepage "https://github.com/alt-plus-f4/ani-cli-plus"
-  version "6.4.3"
+  version "6.5.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.3/ani-cli-plus-aarch64-apple-darwin.tar.gz"
-      sha256 "913d77032d3db439da7a481b5a9ff04f238f8b1653ccfa42834175d7e39d2cbb"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.5.0/ani-cli-plus-aarch64-apple-darwin.tar.gz"
+      sha256 "deeb75fce4643352b1a0431624c534c400b2a24501d81ee550f13f2a564ab5a1"
     end
     on_intel do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.3/ani-cli-plus-x86_64-apple-darwin.tar.gz"
-      sha256 "a0ccb59488b128a1361ffd33af4ebb1790d78c24099e7f1db985c5c11c6e35d7"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.5.0/ani-cli-plus-x86_64-apple-darwin.tar.gz"
+      sha256 "31dac39222f9802c2fa3b195f4eb01e7246752717ba360e2565db4031ceaef80"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.3/ani-cli-plus-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f6a85b88f6c8b139f84e8352dcdc74b6b63d60239f6b285d2696d744fd7ad1c1"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.5.0/ani-cli-plus-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8fef5b9fd2b6702044ce86382bb4518ac9de523d41e1c6c595dab6d6d9957c76"
     end
     on_intel do
-      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.4.3/ani-cli-plus-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "edbf70532ba6852c902256ba05e48a312db0948a0f065ca97f6bf6300e9a3d89"
+      url "https://github.com/alt-plus-f4/ani-cli-plus/releases/download/v6.5.0/ani-cli-plus-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5cdfc1e8831ba8c20d1d8820ea862a3858dc492fb32b988e91704d4a34b23787"
     end
   end
 
+  depends_on "alass"
   depends_on "fzf"
   depends_on "mpv"
   on_macos do
